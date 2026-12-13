@@ -10,6 +10,8 @@ bai01/index.html    Bài 1: truyện 爷爷的小店 (16 thành ngữ), từ v�
 bai01/anki.csv      Bộ thẻ Anki trắc nghiệm ABCD của bài 1 (87 thẻ)
 bai02/index.html    Bài 2: truyện 老书店的故事 (15 thành ngữ), từ vựng, bài tập tương tác
 bai02/anki.csv      Bộ thẻ Anki của bài 2 (84 thẻ)
+bai03/index.html    Bài 3: truyện 春节庙会 (14 thành ngữ), bài tập tương tác
+bai03/anki.csv      Bộ thẻ Anki của bài 3 (80 thẻ)
 .nojekyll           Cho GitHub Pages phục vụ file nguyên trạng
 ```
 

@@ -1,0 +1,80 @@
+﻿CY3-001,Thành ngữ「千家万户」(qiānjiā-wànhù) có nghĩa là gì?,"Muôn nhà nghìn hộ, mọi nhà","Đường lớn ngõ nhỏ, khắp phố phường","Phong phú, đa dạng sắc màu",Đâu đâu cũng có,A,,"千家万户 (Thiên gia vạn hộ): Chỉ rất nhiều gia đình (hộ: nhà, hộ gia đình). Chức năng: chủ ngữ, tân ngữ, định ngữ.",CY3::01_Nghia
+CY3-002,Thành ngữ「挨家挨户」(āijiā-āihù) có nghĩa là gì?,Đủ màu sắc,Đủ loại đủ kiểu,Từng nhà một,"Đường lớn ngõ nhỏ, khắp phố phường",C,,"挨家挨户 (Ai gia ai hộ): Hết nhà này sang nhà khác (làm việc gì), không bỏ sót nhà nào. Chức năng: trạng ngữ.",CY3::01_Nghia
+CY3-003,Thành ngữ「家家户户」(jiājiā-hùhù) có nghĩa là gì?,Đủ kiểu đủ loại,Hàng nghìn hàng vạn,Đủ màu sắc,"Nhà nhà, mỗi nhà đều",D,,"家家户户 (Gia gia hộ hộ): Mỗi nhà mỗi hộ, không nhà nào ngoại lệ. Chức năng: chủ ngữ, tân ngữ, định ngữ.",CY3::01_Nghia
+CY3-004,Thành ngữ「大街小巷」(dàjiē-xiǎoxiàng) có nghĩa là gì?,Đâu đâu cũng có,"Đường lớn ngõ nhỏ, khắp phố phường",Từng nhà một,"Phong phú, đa dạng sắc màu",B,,"大街小巷 (Đại nhai tiểu hạng): Các con phố lớn nhỏ; chỉ mọi nơi trong thành phố (巷 = ngõ, hẻm). Chức năng: chủ ngữ, tân ngữ, định ngữ.",CY3::01_Nghia
+CY3-005,Thành ngữ「成群结队」(chéngqún-jiéduì) có nghĩa là gì?,"Nhà nhà, mỗi nhà đều","Phong phú, đa dạng sắc màu","Kéo thành từng đoàn, từng đàn","Muôn nhà nghìn hộ, mọi nhà",C,,"成群结队 (Thành quần kết đội): Nhiều người hoặc động vật tụ lại thành đàn, thành đội. Chức năng: trạng ngữ, định ngữ.",CY3::01_Nghia
+CY3-006,Thành ngữ「四面八方」(sìmiàn-bāfāng) có nghĩa là gì?,Khắp nơi bốn phía,"Kéo thành từng đoàn, từng đàn",Đủ kiểu đủ loại,Hàng nghìn hàng vạn,A,,"四面八方 (Tứ diện bát phương): Chỉ các nơi xung quanh, mọi hướng. Chức năng: định ngữ, tân ngữ.",CY3::01_Nghia
+CY3-007,Thành ngữ「五颜六色」(wǔyán-liùsè) có nghĩa là gì?,"Muôn nhà nghìn hộ, mọi nhà",Đủ màu sắc,"Kéo thành từng đoàn, từng đàn",Hàng nghìn hàng vạn,B,,"五颜六色 (Ngũ nhan lục sắc): Chỉ nhiều màu sắc khác nhau. Chức năng: vị ngữ, định ngữ.",CY3::01_Nghia
+CY3-008,Thành ngữ「丰富多彩」(fēngfù-duōcǎi) có nghĩa là gì?,"Đường lớn ngõ nhỏ, khắp phố phường",Thiên binh vạn mã; thanh thế rầm rộ,"Nhà nhà, mỗi nhà đều","Phong phú, đa dạng sắc màu",D,,"丰富多彩 (Phong phú đa thái): Nội dung phong phú, chủng loại đa dạng (sắc thái khen). Chức năng: vị ngữ, định ngữ.",CY3::01_Nghia
+CY3-009,Thành ngữ「五花八门」(wǔhuā-bāmén) có nghĩa là gì?,Đâu đâu cũng có,Từng nhà một,Khắp nơi bốn phía,"Muôn hình vạn trạng, đủ kiểu",D,,"五花八门 (Ngũ hoa bát môn): Hình thức nhiều và hay thay đổi, rất đa dạng. Chức năng: vị ngữ, định ngữ.",CY3::01_Nghia
+CY3-010,Thành ngữ「各式各样」(gèshì-gèyàng) có nghĩa là gì?,Đủ kiểu đủ loại,"Muôn nhà nghìn hộ, mọi nhà","Kéo thành từng đoàn, từng đàn",Hàng nghìn hàng vạn,A,,"各式各样 (Các thức các dạng): Nhiều kiểu dáng, cách thức khác nhau. Chức năng: vị ngữ, định ngữ.",CY3::01_Nghia
+CY3-011,Thành ngữ「形形色色」(xíngxíng-sèsè) có nghĩa là gì?,"Đường lớn ngõ nhỏ, khắp phố phường",Thiên binh vạn mã; thanh thế rầm rộ,Đủ loại đủ kiểu,"Nhà nhà, mỗi nhà đều",C,,"形形色色 (Hình hình sắc sắc): Chỉ người hoặc vật thuộc đủ loại khác nhau. Chức năng: vị ngữ, định ngữ.",CY3::01_Nghia
+CY3-012,Thành ngữ「比比皆是」(bǐbǐ-jiēshì) có nghĩa là gì?,"Đường lớn ngõ nhỏ, khắp phố phường",Đâu đâu cũng có,"Muôn hình vạn trạng, đủ kiểu",Từng nhà một,B,,"比比皆是 (Tỉ tỉ giai thị): Đâu đâu cũng thấy, rất nhiều (比比 = khắp nơi). Chức năng: vị ngữ.",CY3::01_Nghia
+CY3-013,Thành ngữ「千军万马」(qiānjūn-wànmǎ) có nghĩa là gì?,Thiên binh vạn mã; thanh thế rầm rộ,"Phong phú, đa dạng sắc màu","Muôn nhà nghìn hộ, mọi nhà",Khắp nơi bốn phía,A,,"千军万马 (Thiên quân vạn mã): Chỉ rất đông binh mã hoặc thanh thế lớn lao. Chức năng: tân ngữ, định ngữ, trạng ngữ.",CY3::01_Nghia
+CY3-014,Thành ngữ「成千上万」(chéngqiān-shàngwàn) có nghĩa là gì?,Đủ loại đủ kiểu,"Đường lớn ngõ nhỏ, khắp phố phường",Hàng nghìn hàng vạn,"Muôn hình vạn trạng, đủ kiểu",C,,"成千上万 (Thành thiên thượng vạn): Số lượng rất lớn (成, 上 = đạt tới). Chức năng: vị ngữ, định ngữ.",CY3::01_Nghia
+CY3-015,"Thành ngữ nào có nghĩa: Muôn nhà nghìn hộ, mọi nhà?",成群结队,五花八门,千军万马,千家万户,D,,"千家万户 (Thiên gia vạn hộ) = muôn nhà nghìn hộ, mọi nhà.",CY3::02_Thanh_ngu
+CY3-016,Thành ngữ nào có nghĩa: Từng nhà một?,丰富多彩,挨家挨户,比比皆是,成群结队,B,,挨家挨户 (Ai gia ai hộ) = từng nhà một.,CY3::02_Thanh_ngu
+CY3-017,"Thành ngữ nào có nghĩa: Nhà nhà, mỗi nhà đều?",形形色色,大街小巷,家家户户,丰富多彩,C,,"家家户户 (Gia gia hộ hộ) = nhà nhà, mỗi nhà đều.",CY3::02_Thanh_ngu
+CY3-018,"Thành ngữ nào có nghĩa: Đường lớn ngõ nhỏ, khắp phố phường?",大街小巷,千军万马,家家户户,五花八门,A,,"大街小巷 (Đại nhai tiểu hạng) = đường lớn ngõ nhỏ, khắp phố phường.",CY3::02_Thanh_ngu
+CY3-019,"Thành ngữ nào có nghĩa: Kéo thành từng đoàn, từng đàn?",大街小巷,成群结队,五花八门,挨家挨户,B,,"成群结队 (Thành quần kết đội) = kéo thành từng đoàn, từng đàn.",CY3::02_Thanh_ngu
+CY3-020,Thành ngữ nào có nghĩa: Khắp nơi bốn phía?,五颜六色,形形色色,千家万户,四面八方,D,,四面八方 (Tứ diện bát phương) = khắp nơi bốn phía.,CY3::02_Thanh_ngu
+CY3-021,Thành ngữ nào có nghĩa: Đủ màu sắc?,挨家挨户,四面八方,千家万户,五颜六色,D,,五颜六色 (Ngũ nhan lục sắc) = đủ màu sắc.,CY3::02_Thanh_ngu
+CY3-022,"Thành ngữ nào có nghĩa: Phong phú, đa dạng sắc màu?",丰富多彩,成群结队,成千上万,大街小巷,A,,"丰富多彩 (Phong phú đa thái) = phong phú, đa dạng sắc màu.",CY3::02_Thanh_ngu
+CY3-023,"Thành ngữ nào có nghĩa: Muôn hình vạn trạng, đủ kiểu?",千军万马,家家户户,五花八门,比比皆是,C,,"五花八门 (Ngũ hoa bát môn) = muôn hình vạn trạng, đủ kiểu.",CY3::02_Thanh_ngu
+CY3-024,Thành ngữ nào có nghĩa: Đủ kiểu đủ loại?,挨家挨户,各式各样,四面八方,千家万户,B,,各式各样 (Các thức các dạng) = đủ kiểu đủ loại.,CY3::02_Thanh_ngu
+CY3-025,Thành ngữ nào có nghĩa: Đủ loại đủ kiểu?,形形色色,成群结队,成千上万,大街小巷,A,,形形色色 (Hình hình sắc sắc) = đủ loại đủ kiểu.,CY3::02_Thanh_ngu
+CY3-026,Thành ngữ nào có nghĩa: Đâu đâu cũng có?,四面八方,各式各样,比比皆是,家家户户,C,,比比皆是 (Tỉ tỉ giai thị) = đâu đâu cũng có.,CY3::02_Thanh_ngu
+CY3-027,Thành ngữ nào có nghĩa: Thiên binh vạn mã; thanh thế rầm rộ?,五花八门,挨家挨户,五颜六色,千军万马,D,,千军万马 (Thiên quân vạn mã) = thiên binh vạn mã; thanh thế rầm rộ.,CY3::02_Thanh_ngu
+CY3-028,Thành ngữ nào có nghĩa: Hàng nghìn hàng vạn?,千家万户,成千上万,四面八方,各式各样,B,,成千上万 (Thành thiên thượng vạn) = hàng nghìn hàng vạn.,CY3::02_Thanh_ngu
+CY3-029,Chọn thành ngữ điền vào chỗ trống: 这款手机走进了____，几乎人人都有一部。,四面八方,各式各样,千家万户,成千上万,C,,"Câu hợp với 千家万户: muôn nhà nghìn hộ, mọi nhà.",CY3::03_Dien_cau
+CY3-030,Chọn thành ngữ điền vào chỗ trống: 春节时，____的门口都挂着红灯笼。,家家户户,比比皆是,成群结队,五花八门,A,,"Câu hợp với 家家户户: nhà nhà, mỗi nhà đều.",CY3::03_Dien_cau
+CY3-031,Chọn thành ngữ điền vào chỗ trống: 志愿者____地敲门，提醒大家注意防火。,五花八门,挨家挨户,千军万马,四面八方,B,,Câu hợp với 挨家挨户: từng nhà một.,CY3::03_Dien_cau
+CY3-032,Chọn thành ngữ điền vào chỗ trống: 她走遍了这座城市的____，终于找到了那家老面馆。,成千上万,成群结队,各式各样,大街小巷,D,,"Câu hợp với 大街小巷: đường lớn ngõ nhỏ, khắp phố phường.",CY3::03_Dien_cau
+CY3-033,Chọn thành ngữ điền vào chỗ trống: 放学后，孩子们____地跑出校门。,四面八方,各式各样,家家户户,成群结队,D,,"Câu hợp với 成群结队: kéo thành từng đoàn, từng đàn.",CY3::03_Dien_cau
+CY3-034,Chọn thành ngữ điền vào chỗ trống: 音乐节开幕那天，游客从____赶来。,四面八方,丰富多彩,比比皆是,挨家挨户,A,,Câu hợp với 四面八方: khắp nơi bốn phía.,CY3::03_Dien_cau
+CY3-035,Chọn thành ngữ điền vào chỗ trống: 考试的人那么多，就像____挤过一座小桥。,各式各样,家家户户,千军万马,丰富多彩,C,,Câu hợp với 千军万马: thiên binh vạn mã; thanh thế rầm rộ.,CY3::03_Dien_cau
+CY3-036,Chọn thành ngữ điền vào chỗ trống: 公园里开着____的花，红的、黄的、紫的都有。,家家户户,五颜六色,比比皆是,挨家挨户,B,,Câu hợp với 五颜六色: đủ màu sắc.,CY3::03_Dien_cau
+CY3-037,Chọn thành ngữ điền vào chỗ trống: 学校的课外活动____，有书法、篮球和戏剧。,丰富多彩,四面八方,千家万户,成群结队,A,,"Câu hợp với 丰富多彩: phong phú, đa dạng sắc màu.",CY3::03_Dien_cau
+CY3-038,Chọn thành ngữ điền vào chỗ trống: 网上的广告____，真假很难分辨。,成千上万,大街小巷,五花八门,千军万马,C,,"Câu hợp với 五花八门: muôn hình vạn trạng, đủ kiểu.",CY3::03_Dien_cau
+CY3-039,Chọn thành ngữ điền vào chỗ trống: 这家鞋店的鞋子____，总能找到适合你的。,家家户户,比比皆是,挨家挨户,各式各样,D,,Câu hợp với 各式各样: đủ kiểu đủ loại.,CY3::03_Dien_cau
+CY3-040,Chọn thành ngữ điền vào chỗ trống: 地铁里每天都能遇到____的人。,四面八方,形形色色,千家万户,成群结队,B,,Câu hợp với 形形色色: đủ loại đủ kiểu.,CY3::03_Dien_cau
+CY3-041,Chọn thành ngữ điền vào chỗ trống: 这种连锁咖啡店在市中心____。,五颜六色,形形色色,比比皆是,大街小巷,C,,Câu hợp với 比比皆是: đâu đâu cũng có.,CY3::03_Dien_cau
+CY3-042,Chọn thành ngữ điền vào chỗ trống: 音乐节吸引了____的观众。,成千上万,挨家挨户,五颜六色,形形色色,A,,Câu hợp với 成千上万: hàng nghìn hàng vạn.,CY3::03_Dien_cau
+CY3-043,"Trong thành ngữ「挨家挨户」, chữ「挨」có nghĩa là gì?","Chịu đựng, phải chịu","Từng cái một, lần lượt","Sát gần, kề bên",Bị đánh,B,,"Trong 挨家挨户, 挨 = từng cái một, lần lượt.",CY3::04_Chu_trong_thanh_ngu
+CY3-044,"Trong thành ngữ「千家万户」, chữ「户」có nghĩa là gì?",Cửa sổ,"Làng, thôn",Người bảo vệ,"Nhà, hộ gia đình",D,,"Trong 千家万户, 户 = nhà, hộ gia đình.",CY3::04_Chu_trong_thanh_ngu
+CY3-045,"Trong thành ngữ「大街小巷」, chữ「巷」có nghĩa là gì?",Cống rãnh,Quảng trường,Nhà ga,"Ngõ, hẻm",D,,"Trong 大街小巷, 巷 = ngõ, hẻm.",CY3::04_Chu_trong_thanh_ngu
+CY3-046,"Trong thành ngữ「成群结队」, chữ「结」có nghĩa là gì?","Kết lại, hình thành","Kết thúc, chấm dứt",Cái nút thắt,Kết hôn,A,,"Trong 成群结队, 结 = kết lại, hình thành.",CY3::04_Chu_trong_thanh_ngu
+CY3-047,"Trong thành ngữ「比比皆是」, chữ「比比」có nghĩa là gì?",So sánh với nhau,Thi đấu,"Khắp nơi, đâu đâu",Tỉ lệ,C,,"Trong 比比皆是, 比比 = khắp nơi, đâu đâu.",CY3::04_Chu_trong_thanh_ngu
+CY3-048,"Trong thành ngữ「成千上万」, chữ「上」có nghĩa là gì?",Phía trên,"Đạt tới, lên tới",Lần trước,Đi lên cầu thang,B,,"Trong 成千上万, 上 = đạt tới, lên tới.",CY3::04_Chu_trong_thanh_ngu
+CY3-049,"Trong thành ngữ「丰富多彩」, chữ「彩」có nghĩa là gì?","Màu sắc, sắc thái","Giải thưởng, xổ số",Mây,Rau,A,,"Trong 丰富多彩, 彩 = màu sắc, sắc thái.",CY3::04_Chu_trong_thanh_ngu
+CY3-050,"Trong thành ngữ「千军万马」, chữ「军」có nghĩa là gì?",Bộ quân phục,Quân cờ,"Quân đội, binh lính",Con ngựa chiến,C,,"Trong 千军万马, 军 = quân đội, binh lính.",CY3::04_Chu_trong_thanh_ngu
+CY3-051,Câu nào dùng thành ngữ ĐÚNG?,他一个人成群结队地回家了。,教室里只有三个同学，真是成千上万。,他只有一件衣服，真是各式各样。,春节前，志愿者挨家挨户地送春联。,D,,挨家挨户 làm trạng ngữ: từng nhà một. Các câu còn lại dùng sai ngữ cảnh.,CY3::05_Dung_sai
+CY3-052,Câu nào dùng thành ngữ ĐÚNG?,教室里只有三个同学，真是成千上万。,公园里五颜六色的花开满了。,他只有一件衣服，真是各式各样。,房间里只有一把椅子，真是比比皆是。,B,,五颜六色 làm định ngữ chỉ màu sắc. Các câu còn lại dùng sai ngữ cảnh.,CY3::05_Dung_sai
+CY3-053,Câu nào dùng thành ngữ ĐÚNG?,他只有一件衣服，真是各式各样。,房间里只有一把椅子，真是比比皆是。,大学门口的小吃店比比皆是。,他一个人成群结队地回家了。,C,,比比皆是 làm vị ngữ: đâu đâu cũng có. Các câu còn lại dùng sai ngữ cảnh.,CY3::05_Dung_sai
+CY3-054,Từ「春节」(chūnjié) nghĩa là gì?,Tết Nguyên đán,câu đối Tết,xếp hàng,mặt nạ,A,,春节 (chūnjié) = tết nguyên đán.,CY3::06_Tu_vung
+CY3-055,Từ「社区」(shèqū) nghĩa là gì?,đèn lồng,"khu dân cư, khu phố",múa rồng,du khách,B,,"社区 (shèqū) = khu dân cư, khu phố.",CY3::06_Tu_vung
+CY3-056,Từ「志愿者」(zhìyuànzhě) nghĩa là gì?,"hội chùa, chợ phiên ngày Tết","xiếc, tạp kỹ",chỉ đường,tình nguyện viên,D,,志愿者 (zhìyuànzhě) = tình nguyện viên.,CY3::06_Tu_vung
+CY3-057,Từ「春联」(chūnlián) nghĩa là gì?,"quầy hàng, sạp",tranh cắt giấy,bầu không khí,câu đối Tết,D,,春联 (chūnlián) = câu đối tết.,CY3::06_Tu_vung
+CY3-058,Từ「灯笼」(dēnglong) nghĩa là gì?,đèn lồng,xếp hàng,mặt nạ,"ùa tới, đổ về",A,,灯笼 (dēnglong) = đèn lồng.,CY3::06_Tu_vung
+CY3-059,Từ「庙会」(miàohuì) nghĩa là gì?,múa rồng,du khách,"hội chùa, chợ phiên ngày Tết",Tết Nguyên đán,C,,"庙会 (miàohuì) = hội chùa, chợ phiên ngày tết.",CY3::06_Tu_vung
+CY3-060,Từ「摊位」(tānwèi) nghĩa là gì?,"xiếc, tạp kỹ","quầy hàng, sạp",chỉ đường,"khu dân cư, khu phố",B,,"摊位 (tānwèi) = quầy hàng, sạp.",CY3::06_Tu_vung
+CY3-061,Từ「排队」(páiduì) nghĩa là gì?,xếp hàng,tranh cắt giấy,bầu không khí,tình nguyện viên,A,,排队 (páiduì) = xếp hàng.,CY3::06_Tu_vung
+CY3-062,Từ「舞龙」(wǔlóng) nghĩa là gì?,mặt nạ,"ùa tới, đổ về",múa rồng,câu đối Tết,C,,舞龙 (wǔlóng) = múa rồng.,CY3::06_Tu_vung
+CY3-063,Từ「杂技」(zájì) nghĩa là gì?,du khách,Tết Nguyên đán,đèn lồng,"xiếc, tạp kỹ",D,,"杂技 (zájì) = xiếc, tạp kỹ.",CY3::06_Tu_vung
+CY3-064,Từ「剪纸」(jiǎnzhǐ) nghĩa là gì?,chỉ đường,tranh cắt giấy,"khu dân cư, khu phố","hội chùa, chợ phiên ngày Tết",B,,剪纸 (jiǎnzhǐ) = tranh cắt giấy.,CY3::06_Tu_vung
+CY3-065,Từ「面具」(miànjù) nghĩa là gì?,bầu không khí,tình nguyện viên,mặt nạ,"quầy hàng, sạp",C,,面具 (miànjù) = mặt nạ.,CY3::06_Tu_vung
+CY3-066,Từ「游客」(yóukè) nghĩa là gì?,du khách,"ùa tới, đổ về",câu đối Tết,xếp hàng,A,,游客 (yóukè) = du khách.,CY3::06_Tu_vung
+CY3-067,Từ「指路」(zhǐlù) nghĩa là gì?,Tết Nguyên đán,chỉ đường,đèn lồng,múa rồng,B,,指路 (zhǐlù) = chỉ đường.,CY3::06_Tu_vung
+CY3-068,Từ「气氛」(qìfēn) nghĩa là gì?,"khu dân cư, khu phố","hội chùa, chợ phiên ngày Tết","xiếc, tạp kỹ",bầu không khí,D,,气氛 (qìfēn) = bầu không khí.,CY3::06_Tu_vung
+CY3-069,Từ「涌」(yǒng) nghĩa là gì?,tình nguyện viên,"quầy hàng, sạp",tranh cắt giấy,"ùa tới, đổ về",D,,"涌 (yǒng) = ùa tới, đổ về.",CY3::06_Tu_vung
+CY3-070,Tình nguyện viên đi phát câu đối Tết hết nhà này sang nhà khác. Thành ngữ nào trong truyện diễn tả điều đó?,挨家挨户,成群结队,四面八方,大街小巷,A,,"挨家挨户 = từng nhà một, làm trạng ngữ.",CY3::07_Truyen
+CY3-071,Người dân đổ về hội chùa từ mọi hướng. Thành ngữ nào trong truyện hợp?,家家户户,千军万马,四面八方,五花八门,C,,"四面八方 = khắp bốn phía, mọi hướng.",CY3::07_Truyen
+CY3-072,Đèn lồng trong hội chùa có nhiều MÀU. Thành ngữ nào tả màu sắc?,比比皆是,五颜六色,成千上万,千家万户,B,,五颜六色 chỉ riêng màu sắc.,CY3::07_Truyen
+CY3-073,Du khách cầm điện thoại chụp ảnh đâu đâu cũng thấy. Thành ngữ nào hợp?,比比皆是,成群结队,大街小巷,千军万马,A,,"比比皆是 = đâu đâu cũng có, làm vị ngữ.",CY3::07_Truyen
+CY3-074,Cảnh đám đông đổ về quảng trường được ví như quân đội đông đảo. Thành ngữ nào hợp?,家家户户,五颜六色,千军万马,挨家挨户,C,,"千军万马 = thanh thế rầm rộ, đông đảo.",CY3::07_Truyen
+CY3-075,"Thành ngữ nào chỉ việc làm LẦN LƯỢT từng nhà một (trạng ngữ), không bỏ sót nhà nào?",家家户户,千家万户,大街小巷,挨家挨户,D,,挨家挨户 là cách làm việc; 家家户户 chỉ mọi nhà.,CY3::08_Compare
+CY3-076,Thành ngữ nào chỉ số lượng “hàng nghìn hàng vạn”?,千家万户,成千上万,千军万马,大街小巷,B,,"成千上万 = số lượng rất lớn; 千家万户 nói về nhà, hộ.",CY3::08_Compare
+CY3-077,Thành ngữ nào chỉ RIÊNG màu sắc?,丰富多彩,各式各样,五颜六色,五花八门,C,,"五颜六色 = đủ màu; 丰富多彩 rộng hơn (nội dung, hoạt động).",CY3::08_Compare
+CY3-078,"Thành ngữ nào mang sắc thái khen, chỉ nội dung phong phú (hoạt động, chương trình)?",丰富多彩,五花八门,形形色色,各式各样,A,,丰富多彩 mang nghĩa khen.,CY3::08_Compare
+CY3-079,"Thành ngữ nào chỉ nhiều loại người, vật khác nhau (đủ loại người)?",五颜六色,形形色色,比比皆是,成群结队,B,,形形色色 = đủ loại người và vật.,CY3::08_Compare
+CY3-080,Thành ngữ nào chỉ mọi ngõ ngách phố phường trong thành phố?,四面八方,千家万户,家家户户,大街小巷,D,,大街小巷 gồm phố lớn và ngõ nhỏ trong thành phố.,CY3::08_Compare
