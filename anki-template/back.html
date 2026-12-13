@@ -1,0 +1,18 @@
+{{FrontSide}}
+
+<hr id="answer">
+
+<div class="card-wrap">
+  <div class="ans">Đáp án: <b>{{答案}}</b></div>
+  {{#理解}}<div class="why">{{理解}}</div>{{/理解}}
+</div>
+
+<script>
+(function () {
+  var a = "{{答案}}".replace(/\s/g, "").toUpperCase();
+  document.querySelectorAll(".opt").forEach(function (o) {
+    if (o.getAttribute("data-k") === a) o.classList.add("ok");
+    else o.classList.add("dim");
+  });
+})();
+</script>
