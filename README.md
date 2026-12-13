@@ -30,7 +30,7 @@ bai02/anki.csv      Bộ thẻ Anki của bài 2 (84 thẻ)
 
 ## Gắn podcast Spotify
 
-Trong `bai01/index.html`, tìm thẻ `<iframe id="sp" ...>` (bài 2: dán thẻ iframe vào chỗ có dòng chú thích Spotify) và đổi mã tập sau `/embed/episode/` thành mã tập của bạn
+Trong `bai01/index.html`, tìm thẻ `<iframe id="sp" ...>`  và đổi mã tập sau `/embed/episode/` thành mã tập của bạn
 (mã 22 ký tự trong link `open.spotify.com/episode/...`). Tập phải đã xuất bản thì mới phát được.
 
 ## Import Anki
