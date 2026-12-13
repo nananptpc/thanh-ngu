@@ -8,6 +8,8 @@ Trang học thành ngữ qua truyện ngắn có pinyin, podcast Spotify và bà
 index.html          Mục lục các bài
 bai01/index.html    Bài 1: truyện 爷爷的小店 (16 thành ngữ), từ vựng, bài tập tương tác
 bai01/anki.csv      Bộ thẻ Anki trắc nghiệm ABCD của bài 1 (87 thẻ)
+bai02/index.html    Bài 2: truyện 老书店的故事 (15 thành ngữ), từ vựng, bài tập tương tác
+bai02/anki.csv      Bộ thẻ Anki của bài 2 (84 thẻ)
 .nojekyll           Cho GitHub Pages phục vụ file nguyên trạng
 ```
 
@@ -28,7 +30,7 @@ bai01/anki.csv      Bộ thẻ Anki trắc nghiệm ABCD của bài 1 (87 thẻ)
 
 ## Gắn podcast Spotify
 
-Trong `bai01/index.html`, tìm thẻ `<iframe id="sp" ...>` và đổi mã tập sau `/embed/episode/` thành mã tập của bạn
+Trong `bai01/index.html`, tìm thẻ `<iframe id="sp" ...>` (bài 2: dán thẻ iframe vào chỗ có dòng chú thích Spotify) và đổi mã tập sau `/embed/episode/` thành mã tập của bạn
 (mã 22 ký tự trong link `open.spotify.com/episode/...`). Tập phải đã xuất bản thì mới phát được.
 
 ## Import Anki
